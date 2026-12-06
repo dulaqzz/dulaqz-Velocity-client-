@@ -31,7 +31,7 @@ public final class VelocityClient implements ClientModInitializer {
 
     private static void onClientTick(Minecraft client) {
         if (client.getWindow() == null) return;
-        long window = client.getWindow().getWindow();
+        long window = client.getWindow().handle();
         boolean rightShift = GLFW.glfwGetKey(window, GLFW.GLFW_KEY_RIGHT_SHIFT) == GLFW.GLFW_PRESS;
         if (rightShift && !rightShiftWasDown && client.screen == null) client.setScreen(new ClickGuiScreen());
         rightShiftWasDown = rightShift;
