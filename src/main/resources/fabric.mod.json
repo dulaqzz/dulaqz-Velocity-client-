@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "velocityclient",
+  "version": "${version}",
+  "name": "Velocity Client",
+  "description": "Lightweight client-side HUD and Click GUI for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["id.velocity.client.VelocityClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
